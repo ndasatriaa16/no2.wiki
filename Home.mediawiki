@@ -1,0 +1,7 @@
+-User Story
+ SEBAGAI  ====== SAYA INGIN BISA =============================  SEHINGGA ==================================  Prioritas ===============
+  Penumpang       Memilih rute                Saya bisa mendapatkan tujuan sesuai dengan rute                  *****
+  Penumpang       Melihat angkot di peta      Saya bisa mnegetahui angkot yang terdekat                        *****
+  Penumpang       Menekan ikon Borong         Saya bisa pergi kehalaman borong                                 ****
+  Penumpang       Menekan ikon account        Saya bisa pergi ke halaman akun                                  ****
+  Penumpang       Menekan ikon home           Saya bisa kembali kehalaman awal                                 ****   
